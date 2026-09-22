@@ -43,6 +43,13 @@ Predicting hourly/daily electricity demand using time-series models.
 - **Result:** XGBoost reduced MAE by 8.1% over the baseline
 - **Stack:** `Python` `Prophet` `XGBoost` `Pandas`
 
+### ⚡ [Electrical Signal Anomaly / Fault Detection](https://github.com/emanalhorany/electrical-fault-detection)
+Detecting faults in electrical signals using signal processing + ML.
+- **Data:** Simulated/real electrical line signals
+- **Approach:** FFT feature extraction → classification models
+- **Result:** Accuracy: 99.6% , F1-Score: 99.5%
+- **Stack:** `Python` `Scipy` `Scikit-learn`
+- 
 ---
 
 ## 🎯 Currently Focused On
